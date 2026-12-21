@@ -8,7 +8,7 @@
 
 As a mother, I find it fascinating to watch my son learn to recognise animals. He can recognise dogs of different shapes, sizes and colours, yet occasionally calls a cat a dog. This inspired me to ask how machines recognise visual categories, how they generalise from previous experience, and why they sometimes make mistakes.
 
-Learning to See explores these questions through a small practical image-classification experiment using a vision-language foundation model. My son's informal responses provide a personal observation that motivates further investigation; they are not a controlled scientific assessment of his development or intelligence.
+Learning to See explores these questions through a small practical image-classification experiment using a vision-language foundation model. My 2 year old child's informal responses provide a personal observation that motivates further investigation; they are not a controlled scientific assessment of his development or intelligence.
 
 ## Research questions
 
