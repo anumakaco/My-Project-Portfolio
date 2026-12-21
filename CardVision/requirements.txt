@@ -1,0 +1,13 @@
+torch
+torchvision
+opencv-python
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+Pillow
+easyocr
+streamlit
+transformers
+grad-cam
