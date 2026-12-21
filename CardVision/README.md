@@ -67,3 +67,25 @@ Python, Anaconda, Jupyter Notebook, PyTorch, torchvision, ResNet18, OpenCV, NumP
 ## Scope and status
 
 This case study documents the implemented prototype and its observed results. Automated grading accuracy, authenticity verification, surface defect accuracy and production-scale performance are not established. No official grade is assigned. Source notebooks, model weights, data and any screenshots should only be uploaded after checking their accuracy, provenance, sharing permissions and confidentiality.
+
+## Foundation Model and Visual Similarity Experiments
+
+Extended CardVision with OpenAI's pretrained CLIP vision-language foundation model using Hugging Face Transformers.
+
+### Zero-Shot Classification
+
+Evaluated CLIP on six trading card images across three character categories without task-specific retraining.
+
+- Correct predictions: 6/6
+- Classification accuracy: 100%
+
+### Visual Similarity Search
+
+Generated 512-dimensional image embeddings and used cosine similarity to retrieve the closest matching cards.
+
+- Correct top-1 character matches: 5/6
+- Retrieval accuracy: 83.33%
+
+One Pikachu image was incorrectly matched to Charizard, demonstrating the limitations of visual similarity when used independently.
+
+These small-scale experiments illustrate the potential of combining foundation models, visual similarity, OCR and expert verification for AI-assisted card identification. Further validation with larger, representative datasets is required before commercial deployment.
